@@ -1,4 +1,4 @@
-[Link to Example](https://github.com/movielala/video-player-auto-embedder/examples/sync.html)
+[Link to Example](https://github.com/movielala/video-player-auto-embedder/blob/master/examples/sync.html)
 
 ```html
 <script src="path/to/embed.js"></script>
