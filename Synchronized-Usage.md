@@ -1,5 +1,3 @@
-### Synchronized
-
 [Link to Example](/examples/sync.html)
 
 ```html
