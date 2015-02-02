@@ -1,4 +1,4 @@
-[Link to Example](https://github.com/movielala/video-player-auto-embedder/examples/async-with-loader.html)
+[Link to Example](https://github.com/movielala/video-player-auto-embedder/blob/master/examples/async-with-loader.html)
 
 ```html
 <script>
